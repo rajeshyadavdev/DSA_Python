@@ -36,6 +36,7 @@
 - **Best Approach:** `n * (n + 1)` formula (`O(1)` time, `O(1)` space).
 - **Hint:** Sum of first `n` natural numbers ko 2 se multiply karo.
 - **Output:** `20`
+
 ### 3. Sum of First N Odd Numbers (`n = 4`)
 
 - **Simple Meaning:** Pehle 4 odd numbers (`1, 3, 5, 7`) ka sum nikalo.
@@ -143,17 +144,17 @@
 ### 16. Power of Two (`n = 16`)
 
 - **Simple Meaning:** Kya `n` ko `2^x` ke roop mein likha ja sakta hai?
-- **Kaise Tackle Karein:** Binary mein 2 ki powers mein sirf ek `1` bit hota hai (jaise `16 = 10000`, `15 = 01111`).
-- **Best Approach:** Bitwise AND trick: `n > 0 and (n & (n - 1)) == 0` (`O(1)` time, `O(1)` space).
-- **Hint:** `16 & 15` (`10000 & 01111`) calculate karo.
+- **Kaise Tackle Karein:** Jab tak `n` `2` se poora divide hota hai (`n % 2 == 0`), tab tak `n //= 2` karte jao; end mein agar `n == 1` bache to power of two hai (`n <= 0` ke liye `false`).
+- **Best Approach:** Repeated division by 2 (`O(log2 n)` time, `O(1)` space).
+- **Hint:** `16 -> 8 -> 4 -> 2 -> 1`, last mein `1` bacha to `true`.
 - **Output:** `true`
 
-### 17. Fast Exponentiation / `pow(x, n)` (`x = 2, n = 10`)
+### 17. Power of a Number (`x = 2, n = 10`)
 
-- **Simple Meaning:** `2^10` bina 10 baar multiply kiye tezi se nikalo (negative power bhi handle karo).
-- **Kaise Tackle Karein:** Power even ho to `(x^2)^(n/2)` karo, aur odd ho to `x * x^(n-1)` karo.
-- **Best Approach:** Binary Exponentiation (`O(log n)` time, `O(1)` iterative space).
-- **Hint:** `2^10 -> 4^5 -> 4 * 4^4 -> 4 * 16^2 -> 4 * 256`.
+- **Simple Meaning:** `x` ki power `n` (`x^n`) nikalo (negative power ke liye `1 / x^(-n)`).
+- **Kaise Tackle Karein:** Recursion ya loop se `x` ko `n` baar multiply karo (`pow(x, n) = x * pow(x, n - 1)`), base case `n == 0` par `1` return.
+- **Best Approach:** Recursive / iterative multiplication (`O(n)` time, `O(n)` call stack for recursion or `O(1)` space for iterative).
+- **Hint:** `2^0 = 1`, `2^1 = 2`, ..., `2^10 = 1024`.
 - **Output:** `1024`
 
 ### 18. Count Trailing Zeros in Factorial (`n = 25`)
@@ -172,21 +173,6 @@
 - **Hint:** `20` se chhote primes: `2, 3, 5, 7, 11, 13, 17, 19`.
 - **Output:** `8`
 
-### 20. Valid Palindrome String via Recursion (`s = "madam"`)
-
-- **Simple Meaning:** Recursion use karke check karo ki string aage aur peeche se same hai ya nahi.
-- **Kaise Tackle Karein:** Do pointers `left` (`0`) aur `right` (`len-1`) lo; agar `s[left] != s[right]` to `false`, warna `check(left + 1, right - 1)` call karo.
-- **Best Approach:** Two-pointer recursion (`O(n)` time, `O(n)` recursion stack space).
-- **Hint:** Base case: jab `left >= right` ho jaaye to `true` return karo.
-- **Output:** `true`
-
-### 21. Tower of Hanoi / Minimum Moves (`n = 3` disks)
-
-- **Simple Meaning:** `3` disks ko Source rod se Destination rod par le jaane mein minimum kitne moves lagenge?
-- **Kaise Tackle Karein:** Pehle `n-1` disks helper rod par bhejo, phir badi disk destination par rakho, phir `n-1` disks wapas lao: `moves(n) = 2 * moves(n-1) + 1`.
-- **Best Approach:** Recursive recurrence relation (`O(2^n)` steps to print moves, `O(1)` math formula `2^n - 1` for count).
-- **Hint:** `2^3 - 1` lagao.
-- **Output:** `7`
 
 ---
 

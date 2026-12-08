@@ -4,10 +4,10 @@ My structured practice log for Data Structures, Algorithms, Math, Recursion, and
 
 ## Progress Tracker
 
-| Chapter   | Topic                                | Status      | Questions Done |
-| :-------- | :----------------------------------- | :---------- | :------------- |
-| Chapter 1 | Basics, Math, Recursion & Complexity | In Progress | 6 / 20         |
-| Chapter 2 | Arrays & Hashing                     | Pending     | 0 / 20         |
+| Chapter   | Topic             | Status      | Questions Done |
+| :-------- | :---------------- | :---------- | :------------- |
+| Chapter 1 | Basics, Math      | In Progress | 19             |
+| Chapter 2 | Bits manipulation | Pending     | 0 / 20         |
 
 ## Key Rules I Follow
 
