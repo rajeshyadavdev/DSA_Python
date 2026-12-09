@@ -1,5 +1,6 @@
-# Chapter 2: Bit Manipulation — Basics to Core Drills
+# Chapter 2: Number System
 
+## 1. Binary Number
 # Bitwise Operators — Rules, Examples & When to Use
 
 Bitwise operators numbers ke decimal value ke bajay unki **binary (`0` aur `1`) bits** par bit-by-bit kaam karte hain.

@@ -1,4 +1,4 @@
-# Chapter 1: Basics, Math, Recursion & Complexity
+# Chapter 1: Basics, Math & Complexity
 
 > **20 Questions — Complete Drill Set (Basics + Interview High-Yield)**
 
