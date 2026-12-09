@@ -4,10 +4,10 @@ My structured practice log for Data Structures, Algorithms, Math, Recursion, and
 
 ## Progress Tracker
 
-| Chapter   | Topic             | Status      | Questions Done |
-| :-------- | :---------------- | :---------- | :------------- |
-| Chapter 1 | Basics, Math      | In Progress | 19             |
-| Chapter 2 | Bits manipulation | Pending     | 0 / 20         |
+| Chapter   | Topic         | Status      | Questions Done |
+| :-------- | :------------ | :---------- | :------------- |
+| Chapter 1 | Basics, Math  | In Progress | 19 / 30        |
+| Chapter 2 | Number System | In Progress | 6 / 30         |
 
 ## Key Rules I Follow
 
@@ -17,5 +17,10 @@ My structured practice log for Data Structures, Algorithms, Math, Recursion, and
 
 ## Folder Structure
 
-- `chapter_01_basics_math_recursion/` — Practice scripts and drill notes
-- `chapter1_drill_set.md` — 20-question drill set with hints and outputs
+- `chapter_01_basics_math/` — Practice scripts and drill notes
+- `basics_math_recursion.md` — 19-question drill set with hints and outputs
+
+##
+
+- `chapter_02_number_system/` — Practice scripts and drill notes
+- `number_system.md` — 30-question drill set with hints and outputs

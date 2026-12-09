@@ -173,10 +173,10 @@
 - **Hint:** `20` se chhote primes: `2, 3, 5, 7, 11, 13, 17, 19`.
 - **Output:** `8`
 
-
 ---
 
 ## Interview Pro-Tips (Chapter 1 Ke Liye)
 
 - **Constraints dekh kar complexity guess karo:** Agar interview mein `N <= 10^9` ya `10^18` diya hai, to `O(N)` loop **TLE (Time Limit Exceeded)** dega — wahan pakka `O(log N)` ya `O(1)` math/bit logic lagega.
 - **Modulo Arithmetic (`10^9 + 7`):** Bade factorial ya power questions mein interviewer aksar answer `% 1000000007` mein maangta hai taaki integer overflow na ho.
+

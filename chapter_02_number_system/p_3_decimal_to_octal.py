@@ -1,19 +1,19 @@
 def decimal_to_octal(decimal: int) -> str:
   
     if decimal == 0:
-        return 0
+        return "0"
       
-    ocatal: str = ""
+    octal: str = ""
     while decimal > 0:
-      ocatal = str(decimal % 4) +ocatal
-      decimal //= 4
-    return ocatal     
+      ocatal = str(decimal % 8) + ocatal
+      decimal //= 8
+    return octal     
 
         
        
 if __name__ == "__main__":
-    decimal:int = 11
+    decimal:int = 18
     result:str = decimal_to_octal(decimal)
-    print(f"Decimal of ocatal {decimal} is {result}")  
+    print(f"Decimal:{decimal} = Octal:{result}")  
   
-# Decimal of ocatal 11 is 23
+# Decimal:18 = Octal:22
